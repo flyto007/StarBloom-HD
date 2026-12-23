@@ -1,0 +1,24 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+local.properties
+keystore.properties
+keystore/
+*.jks
+*.keystore
+*.p12
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+dist/*-source.zip
+dist/*.idsig
+
+# Local tooling artifacts that are not part of the project
+/dsh-skill-atlas/
